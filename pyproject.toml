@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+python_requires = ">=3.12"
+
+[project]
+name = "expense_tracker"
+version = "0.1.0"
+description = "Personal finance tracker API with FastAPI"
+authors = [
+    { name="Otabek Abdiraimov", email="otabekabdiraimovv@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi",
+    "sqlmodel",
+    "uvicorn[standard]",
+    "psycopg[binary]",
+    "python-dotenv",
+    "passlib",
+    "pyjwt",
+    "alembic"
+]
+
+[tool.uvicorn]
+reload = true
+workers = 4
